@@ -1,4 +1,4 @@
-# SplatShot: 3D Face Avatar Generation from a Single Unconstrained Photo
+# SplatShot: Replacing People in 3D Gaussian Splatting Scenes from a Single Photo
 
 [Hao Liang](https://hliang2.github.io/)¹ &nbsp;·&nbsp; [Zhixuan Ge](TODO)¹ &nbsp;·&nbsp; [Soumendu Majee](TODO)² &nbsp;·&nbsp; [Joanna Li](TODO)¹ &nbsp;·&nbsp; [Ashok Veeraraghavan](TODO)¹ &nbsp;·&nbsp; [Guha Balakrishnan](TODO)¹
 
@@ -8,9 +8,9 @@
 
 ---
 
-![Teaser](assets/teaser.png)
+![Teaser](assets/teaser_cvpr.jpg)
 
-Given a single in-the-wild photo, SplatShot generates a photorealistic 3D Gaussian Splatting (3DGS) face avatar renderable from arbitrary viewpoints — no per-subject training required.
+Given a single photo of a person (left), SplatShot replaces the person in a 3D Gaussian Splatting (3DGS) model of a scene captured with a phone. The scene is shown before and after the replacement, and the edited scene from two cameras, marked in the scene with the colors of their frames (right). Face, hair and clothing follow the photo; pose, cameras and background stay as captured.
 
 ---
 

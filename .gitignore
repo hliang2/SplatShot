@@ -34,6 +34,8 @@ debug_*/
 !assets/*.jpg
 !docs/static/images/*.jpg
 *.mp4
+!docs/static/videos/*.mp4
+!docs/static/videos/*.jpg
 *.gif
 !assets/*.gif
 !docs/static/images/*.gif
